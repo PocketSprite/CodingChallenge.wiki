@@ -1,6 +1,6 @@
 # Build Something Awesome, win €1000 of prizes
 We're excited to see what developers will bring to the PocketSprite platform.
-August 31, 2018 - we will announce the winner of the PocketSprite Programming Competition.
+Deadline closes 31, 2018 - we will announce the winner of the PocketSprite Programming Competition shortly after.
 
 ## Qualification
 * Entries are open to anyone. 
